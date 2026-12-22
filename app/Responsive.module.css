@@ -1,0 +1,99 @@
+.filterLayout > .sidebar {
+  flex-shrink: 0;
+}
+
+.notesWrapper,
+.noteList > li {
+  min-width: 0;
+}
+
+.noteList > li,
+.noteText {
+  overflow-wrap: anywhere;
+}
+
+.toolbar {
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.toolbar input {
+  min-width: 0;
+}
+
+.noteActions {
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.retryButton {
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.modalBackdrop {
+  padding: 16px;
+}
+
+.modalPanel {
+  max-height: calc(100dvh - 32px);
+  overflow-y: auto;
+}
+
+.footerContent {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.footerLinks {
+  flex-wrap: wrap;
+}
+
+@media (max-width: 640px) {
+  div.filterLayout {
+    flex-direction: column;
+  }
+
+  .filterLayout > .sidebar {
+    width: 100%;
+    border-right: 0;
+  }
+
+  .filterMenu ul {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .filterMenu ul > li {
+    margin-bottom: 0;
+  }
+
+  main.notesPage {
+    width: 100%;
+  }
+
+  .notesPage > .toolbar {
+    gap: 12px;
+  }
+
+  .toolbar > ul {
+    order: 3;
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  div.previewPanel {
+    margin: 0;
+    padding: 8px;
+  }
+
+  .footerContent > .footerLinks {
+    gap: 0 16px;
+  }
+}
+
+@media (max-width: 360px) {
+  ul.noteList {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -1,0 +1,36 @@
+export const NOTE_TAGS = [
+  'Todo',
+  'Work',
+  'Personal',
+  'Meeting',
+  'Shopping',
+] as const;
+
+export type NoteTag = (typeof NOTE_TAGS)[number];
+
+export interface Note {
+  id: string;
+  title: string;
+  content: string;
+  tag: NoteTag;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export interface NewNote {
+  title: string;
+  content: string;
+  tag: NoteTag;
+}
+
+export interface FetchNotesParams {
+  page: number;
+  search: string;
+  tag?: NoteTag;
+  signal?: AbortSignal;
+}
+
+export interface FetchNotesResponse {
+  notes: Note[];
+  totalPages: number;
+}
