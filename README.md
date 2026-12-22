@@ -47,4 +47,3 @@ npm run build
 - [Assignment](https://www.edu.goit.global/uk/learn/39153109/52167586/52177935/homework)
 - [GoIT styles for the Zustand assignment](https://github.com/goitacademy/react-notehub-styles/tree/hw-08).
 - [GoIT styles in the base project](https://github.com/goitacademy/react-notehub-styles/tree/hw-06). See `GOIT_STYLES_LICENSE` for the MIT notice.
-- [Sofiia Dorosh's example](https://github.com/sofiiadorosh/06-notehub-nextjs), used as a reference for routing and hydration.
